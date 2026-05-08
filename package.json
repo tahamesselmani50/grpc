@@ -1,0 +1,14 @@
+{
+  "name": "grpc-tp",
+  "version": "1.0.0",
+  "description": "TP7 Introduction a gRPC avec Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.4",
+    "@grpc/proto-loader": "^0.7.15"
+  }
+}
